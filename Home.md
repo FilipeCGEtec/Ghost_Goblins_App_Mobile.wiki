@@ -10,6 +10,7 @@ Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️
   - Button
   - Image
   - Text
+  - Icon
 ## Diagramação do Projeto
 - Navegação das telas
 - Posicionamento de widgets na tela
