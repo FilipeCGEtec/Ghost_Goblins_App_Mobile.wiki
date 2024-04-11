@@ -13,4 +13,6 @@ Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️
   - Icon
 ## Diagramação do Projeto
 - Navegação das telas
-- Posicionamento de widgets na tela
+  - Tela de Inicio
+  - Bestiário
+  - História
