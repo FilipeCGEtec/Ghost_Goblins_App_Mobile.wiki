@@ -1,3 +1,5 @@
 # Flutter
-O flutter é uma estrutura de código desenvolvido pela Google. Desenvolvedores utilizam o flutter para o front-end e full-stack para a interface de usuário.
-O flutter pode ser utilizado para o desenvovimento mobilel, tanto para Android quanto para IOS.
+O flutter é um framework desenvolvido pela Google. Desenvolvedores utilizam o flutter para o front-end e full-stack para a interface de usuário.
+
+O flutter pode ser utilizado para o desenvolvimento mobile, tanto para Android quanto para IOS com um mesmo código, tendo o fator versatilidade em seu desenvolvimento, sendo ideal para empresas que trabalham na área.
+
