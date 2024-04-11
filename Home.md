@@ -12,7 +12,7 @@ Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️
   - Text
   - Icon
 ## Diagramação do Projeto
-- Navegação das telas
+- **Navegação das telas**
   - Tela de Inicio
   - Bestiário
   - História
