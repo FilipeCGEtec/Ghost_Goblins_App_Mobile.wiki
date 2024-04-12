@@ -3,6 +3,8 @@ O Bestiário de Ghost Goblins é um aplicativo mobile feito com o Flutter para o
 
 Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️ 
 
+<img src="https://kanto.legiaodosherois.com.br/w760-h398-cfill/wp-content/uploads/2021/03/legiao_t9loe3Uw8xMZ.jpg.webp">
+
 ## Programas e recursos utilizados
 - [Visual Studio Code](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Visual-Studio-Code). É o editor de código fonte da aplicação, sendo desenvolvido pela Microsoft para o Windows.
 - [Flutter](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Flutter). Kit de desenvolvimento própria para o desenvolvimento de projetos do sistema Android.
