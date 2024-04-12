@@ -9,8 +9,8 @@ Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️
 - **Informação dos Widgets**:
   - [Button](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Button)
   - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
-  - [Text]()
-  - [Icon]()
+  - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
+  - [Icon](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Icon)
 ## Diagramação do Projeto
 - **Navegação das telas**
   - Tela de Inicio
