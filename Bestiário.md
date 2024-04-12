@@ -4,3 +4,4 @@ Será onde o usuário conseguirá as informações sobre todas as criaturas e pe
 As informações da criatura estarão listadas do meio da tela para cima, enquanto abaixo estará a imagem da criatura com dois botões para ir para próxima criatura ou a anterior.
 
 ## Protótipo da Página
+Inserir Imagem
