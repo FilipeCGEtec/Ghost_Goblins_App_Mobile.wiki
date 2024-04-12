@@ -8,7 +8,7 @@ Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️
 - [Flutter](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Flutter). Kit de desenvolvimento própria para o desenvolvimento de projetos do sistema Android.
 - **Informação dos Widgets**:
   - [Button](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Button)
-  - Image
+  - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
   - [Text]()
   - Icon
 ## Diagramação do Projeto
