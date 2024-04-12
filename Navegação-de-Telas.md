@@ -10,7 +10,7 @@ Inserir imagem
  A partir da tela de inicio do aplicativo, pode se seguir para as telas de jogabilidade, história e o bestiário.
 
 ## Tela de História
- Será onde o enredo do jogo será explicado. Toda vez que o nome de um personagem ou criatura for mencionado, ao tocar em seu nome o usuário será redirecionado para a pagina do bestiário com as informações do personagem em questão
+ Será onde o enredo do jogo será explicado. Toda vez que o nome de um personagem ou criatura for mencionado, ao tocar em seu nome o usuário será redirecionado para a pagina do bestiário com as informações do personagem em questão.
 
 A partir da tela de história, pode se seguir para as telas de inicio e bestiário.
 
