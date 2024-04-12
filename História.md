@@ -1,0 +1,4 @@
+# História
+Será onde o enredo do jogo será explicado. Toda vez que o nome de um personagem ou criatura for mencionado, ao tocar em seu nome o usuário será redirecionado para a pagina do bestiário com as informações do personagem em questão
+
+A tela possuirá uma grande caixa de texto que ocupa a maior parte da tela, com uma imagem na parte superior para ilustrar etapa da história.
