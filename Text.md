@@ -1,0 +1,1 @@
+Text exibe uma sequência de texto com uma formatação única para si. Caso não seja especificada uma formatação específica, ele utilizará uma formatação padrão para o texto.
