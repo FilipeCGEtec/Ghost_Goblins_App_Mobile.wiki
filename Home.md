@@ -1,4 +1,4 @@
-# Bem Vindo a wiki do Bestiário de Ghost Goblins!
+# Bem-Vindo a wiki do Bestiário de Ghost Goblins!
 O Bestiário de Ghost Goblins é um aplicativo mobile feito com o Flutter para o sistema Android e possui intuito de ajudar jogadores do jogo a entenderem melhor as criaturas que irão enfrentar durante sua jogatina. Os scripts utilizados para aplicação serão scripts básicos que utilizarão de widgets básicos para sua composição, servindo como uma ferramenta de exemplo para oque o Flutter é capaz de fazer.
 
 Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️ 
