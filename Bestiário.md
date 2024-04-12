@@ -4,9 +4,9 @@ Será onde o usuário conseguirá as informações sobre todas as criaturas e pe
 As informações da criatura estarão listadas do meio da tela para cima, enquanto abaixo estará a imagem da criatura com dois botões para ir para próxima criatura ou a anterior.
 
 ## Widgets Utilizados
-- [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
-- [Button](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/ElevatedButton)
-- [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
+  - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
+  - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
+  - [IconButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/IconButton)
 
 ## Protótipo da Página
 Inserir Imagem
