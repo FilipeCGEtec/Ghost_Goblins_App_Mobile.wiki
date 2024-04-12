@@ -6,6 +6,4 @@ O Visual Studio Code é uma ferramenta de edição de código fonte desenvolvido
 ## Extensões Utilizadas
 -
 -
-## Explicação das Extensões
--
 -
