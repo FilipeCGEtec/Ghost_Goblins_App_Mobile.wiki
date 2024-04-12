@@ -12,7 +12,7 @@ Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️
   - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
   - [Icon](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Icon)
 ## Diagramação do Projeto
-- **Navegação das telas**
+- **[Navegação das telas](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Navega%C3%A7%C3%A3o-de-Telas)**
   - Tela de Inicio
   - Bestiário
   - História
