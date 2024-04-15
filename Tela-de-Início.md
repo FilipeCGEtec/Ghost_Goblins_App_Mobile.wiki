@@ -8,4 +8,4 @@ Dentro da tela de início, o usuário verá a AppBar com os icones que o levarã
 - [Button](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/ElevatedButton)
 - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
 ## Protótipo da Tela
-Insira a imagem
+[[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/Home.png]]
