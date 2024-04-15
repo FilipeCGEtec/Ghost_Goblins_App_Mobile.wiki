@@ -9,4 +9,4 @@ As informações da criatura estarão listadas do meio da tela para cima, enquan
   - [IconButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/IconButton)
 
 ## Protótipo da Página
-Inserir Imagem
+[[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/bestiario.png]]
