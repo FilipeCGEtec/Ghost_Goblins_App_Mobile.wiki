@@ -1,9 +1,12 @@
-# Bem-Vindo a wiki do Bestiário de Ghost Goblins!
+# Bem-Vindo a wiki do Bestiário de Ghost'n Goblins!
 O Bestiário de Ghost Goblins é um aplicativo mobile feito com o Flutter para o sistema Android e possui intuito de ajudar jogadores do jogo a entenderem melhor as criaturas que irão enfrentar durante sua jogatina. Os scripts utilizados para aplicação serão scripts básicos que utilizarão de widgets básicos para sua composição, servindo como uma ferramenta de exemplo para oque o Flutter é capaz de fazer.
 
 Instalação do Aplicativo: 🛠️ **Em progresso** 🛠️ 
 
 <img src="https://kanto.legiaodosherois.com.br/w760-h398-cfill/wp-content/uploads/2021/03/legiao_t9loe3Uw8xMZ.jpg.webp">
+
+## Oque é um Bestiário?
+Os bestiários eram livros alegóricos, por vezes claramente humorísticos e fantasiosos. Em suma, os bestiários listam diferentes tipos de criaturas e descrevem suas características.
 
 ## Programas e recursos utilizados
 - [Visual Studio Code](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Visual-Studio-Code). É o editor de código fonte da aplicação, sendo desenvolvido pela Microsoft para o Windows.
