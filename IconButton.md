@@ -1,6 +1,6 @@
 IconButton é um widget no Flutter que representa um botão contendo um ícone. Ele é frequentemente usado em AppBar ou em outros lugares onde ícones são usados como botões de ação.
 
-<img src="iconbutton.png">
+<img src="img/iconbutton.png">
 
 O ChatMessage é um widget personalizado que exibe uma mensagem de chat e um ícone de menu (representado pelo IconButton) à direita quando a mensagem é do usuário.
 
