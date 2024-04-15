@@ -1,7 +1,7 @@
 # Navegação das telas da aplicação
 ## Diagrama das telas
 
-<img src="img/diagrama.png">
+[[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/diagrama.png]]
 
 ## Tela de início
  Será o início da aplicação, onde será a ponte principal para as outras telas do aplicativo através da [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar).
