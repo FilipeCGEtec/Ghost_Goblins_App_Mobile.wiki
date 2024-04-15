@@ -1,2 +1,2 @@
 # AppBar
- AppBar é um componente utilizado no flutter para aplicações. Normalmente utilizada para comportar outros widgets interactivos ou o com um tesxto de titulo, sendo tipicamente posicionado na parte superior da tela. 
+ 'AppBar' é um elemento utilizado no Flutter para aplicações, usado para criar uma barra de aplicativo na parte superior da tela. Normalmente utilizada para comportar outros elementos interativos dentro dele, como um título, opções de navegação e outras ações relacionadas ao aplicativo. 
