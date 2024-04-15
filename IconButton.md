@@ -1,3 +1,3 @@
-O widget Icon desenha símbolos a partir de um aramzenamento do próprio flutter. O ícone pro padrão vem em um formato quadricular e não são interativos, a não ser que se utilize o widget InconButton.
+IconButton é um widget no Flutter que representa um botão contendo um ícone. Ele é frequentemente usado em AppBar ou em outros lugares onde ícones são usados como botões de ação.
 
-O IconButton é um componente interativo do flutter e é comumente utilizado na AppBar.
+<img src="iconbutton.png">
