@@ -6,6 +6,7 @@ A tela possuirá uma grande caixa de texto que ocupa a maior parte da tela, com 
 ## Widgets Utilizados:
  - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
  - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
+ - [Button](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/ElevatedButton)
 
 ## Protótipo da tela
 [[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/enredo.png]]
