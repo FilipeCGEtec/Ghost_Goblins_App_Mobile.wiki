@@ -1,1 +1,1 @@
-Text exibe uma sequência de texto com uma formatação única para si. Caso não seja especificada uma formatação específica, ele utilizará uma formatação padrão para o texto.
+o elemento Text é usado para exibir texto na interface do usuário. Ele é bastante versátil e permite personalizar a aparência do texto de várias maneiras. 
