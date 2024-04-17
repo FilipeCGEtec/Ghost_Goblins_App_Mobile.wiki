@@ -16,7 +16,7 @@ Os bestiários eram livros alegóricos, por vezes claramente humorísticos e fan
   - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
   - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
   - [IconButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/IconButton)
-  - [Button](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/ElevatedButton)
+  - [ElevatedButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/ElevatedButton)
 ## Diagramação do Projeto
 - **[Navegação das telas](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Navega%C3%A7%C3%A3o-de-Telas)**
   - [Tela de Inicio](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Tela-de-In%C3%ADcio)
