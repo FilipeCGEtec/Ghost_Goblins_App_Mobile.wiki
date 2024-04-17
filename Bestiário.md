@@ -6,7 +6,6 @@ As informações da criatura estarão listadas do meio da tela para cima, enquan
 ## Widgets Utilizados
   - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
   - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
-  - [IconButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/IconButton)
 
 ## Protótipo da Página
 [[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/bestiario.png]]
