@@ -19,6 +19,6 @@ A partir da tela de história, pode se seguir para as telas de inicio e bestiár
 A partir da tela de jogabilidade, pode se seguir para a tela de início.
 
 ## Tela do Bestiário
- Será onde o usuário conseguirá as informações sobre todas as criaturas e personagens presentes no jogo como descrição, história (caso possua), aparecia, ataques, resistência, ETC...
+ Será onde o usuário conseguirá as informações detalhadas sobre todas os inimigos presentes no jogo com sua respectiva descrição e suas características durante o decorrer do jogo
 
 A partir da tela do bestiário, pode se seguir para a tela de início.
