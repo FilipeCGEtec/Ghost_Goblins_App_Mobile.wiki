@@ -10,3 +10,11 @@ A tela possuirá uma grande caixa de texto que ocupa a maior parte da tela, com 
 
 ## Protótipo da tela
 [[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/enredo.png]]
+
+## Página Desenvolvida no App
+[[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/tela_enredo.png]]
+<br><br>
+
+## Widgets Utilizados:
+- [SingleChildScrollView](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/SingleChildScrollView)
+- [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
