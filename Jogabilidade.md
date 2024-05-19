@@ -18,3 +18,4 @@ Esta página sofreu algumas pequenas alterações, se comparado ao seu protótip
 ## Widgets Adicionados
 - [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
 - [SingleChildScrollView](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/SingleChildScrollView)
+- [IconButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/IconButton)
