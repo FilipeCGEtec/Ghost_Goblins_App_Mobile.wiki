@@ -13,7 +13,8 @@
 ## Página Desenvolvida no App
 [[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/img_readme/tela_joga.png]]
 <br><br>
-Esta página sofreu algumas pequenas alterações, se comparado ao seu protótipo original, sendo elas o aumento de tamanho e centralização das imagens e textos presentes na página para uma melhor visualização do usuário, além da adição da AppBar no topo indicando em que página ele está e podendo clicar no botão de voltar a tela de Início.
+Esta página sofreu algumas pequenas alterações, se comparado ao seu protótipo original, sendo elas: o aumento de tamanho e centralização das imagens e textos presentes na página para uma melhor visualização do usuário, a aplicação da mecânica de rolar a tela para obter mais informações sobre a página, além da adição da AppBar sempre fixa no topo indicando em que página ele está e podendo clicar no botão de voltar a tela de Início.
 
 ## Widgets Adicionados
-- [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
+- [AppBar: Barra de aplicativo na parte superior da tela, contendo o título e o botão de voltar.](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
+- [SingleChildScrollView: Permite a rolagem de um único filho que pode ser maior que o tamanho da tela]
