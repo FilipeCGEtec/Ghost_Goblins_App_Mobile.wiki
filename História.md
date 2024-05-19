@@ -16,6 +16,6 @@ A tela possuirá uma grande caixa de texto que ocupa a maior parte da tela, com 
 <br><br>
 Esta página sofreu algumas pequenas alterações, se comparado ao seu protótipo original, sendo elas: o aumento de tamanho e centralização das imagens e textos presentes na página para uma melhor visualização do usuário, a aplicação da mecânica de rolar a tela para obter mais informações sobre a página, além da adição da AppBar sempre fixa no topo indicando em que página ele está e podendo clicar no botão de voltar a tela de Início.
 
-## Widgets Utilizados:
+## Widgets Adicionados:
 - [SingleChildScrollView](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/SingleChildScrollView)
 - [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
