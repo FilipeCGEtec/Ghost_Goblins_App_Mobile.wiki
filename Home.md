@@ -5,8 +5,8 @@ Estado do Projeto: **Concluído**
 
 ## Link para Vídeo do App no Youtube:
 https://youtu.be/opA41VvDlDg
-<br><br><br>
-[]("https://youtube.com/shorts/Q_kiILENTR0?feature=share")
+<br><br>
+[]("https://youtu.be/m4Z96H4smiQ")
 
 ## Oque é um Bestiário?
 Os bestiários eram livros alegóricos, por vezes claramente humorísticos e fantasiosos. Em suma, os bestiários listam diferentes tipos de criaturas e descrevem suas características.
