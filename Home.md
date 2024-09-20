@@ -3,10 +3,9 @@ O Bestiário de Ghost Goblins é um aplicativo mobile feito com o Flutter para o
 
 Estado do Projeto: **Concluído** 
 
-## Link para Vídeo do App no Youtube:
-https://youtu.be/opA41VvDlDg
+## Link para Vídeo do App no Drive:
 <br><br>
-[]("https://drive.google.com/file/d/1V8wjJbNz7HIWxZao2dH9Zpbkz2EyZla4/view?usp=drive_link")
+"https://drive.google.com/file/d/1V8wjJbNz7HIWxZao2dH9Zpbkz2EyZla4/view?usp=drive_link"
 
 ## Oque é um Bestiário?
 Os bestiários eram livros alegóricos, por vezes claramente humorísticos e fantasiosos. Em suma, os bestiários listam diferentes tipos de criaturas e descrevem suas características.
